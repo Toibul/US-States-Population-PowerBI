@@ -25,3 +25,4 @@ The dashboard helps users understand population trends, comparisons, and insight
 - `us-states-population.pbix` – Power BI dashboard file
 **Toibul Sk**  
 GitHub: https://github.com/Toibul
+Screenshot: https://github.com/Toibul/US-States-Population-PowerBI/blob/main/us-states-population(ss).png
